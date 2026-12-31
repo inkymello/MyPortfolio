@@ -8,7 +8,11 @@ export default function Projects({ projects }) {
         <SectionHeader label="Work" title="Featured Projects" number="06" />
         <div className="projects-grid">
           {projects.map((project, i) => (
-            <ScrollReveal key={project.title} delay={i * 120}>
+            <ScrollReveal
+              key={project.title}
+              delay={i * 120}
+              className={i === 0 ? 'featured-project' : ''}
+            >
               <article className={`panel project-panel${i === 0 ? ' featured' : ''}`}>
                 {i === 0 && (
                   <span className="featured-badge">Featured</span>

@@ -1,7 +1,13 @@
 [
   {
-    "name": "Google Project Management",
-    "issuer": "Google",
+    "name": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals",
+    "issuer": "Microsoft",
+    "date": "Issued December 2026",
+    "id": "A62717FC041245AF"
+  },
+  {
+    "name": "Google Project Management Professional Certificate",
+    "issuer": "Google Career Certificates",
     "date": "Issued June 2026",
     "id": "DYU2GD9B153V"
   },
@@ -12,7 +18,7 @@
     "id": "B18K9T6BSMF7"
   },
   {
-    "name": "Snowflake Data Engineering",
+    "name": "Snowflake Data Engineering Professional",
     "issuer": "Snowflake",
     "date": "Issued May 2026",
     "id": "I9ZNYP155YT1"

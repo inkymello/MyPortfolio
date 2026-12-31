@@ -8,7 +8,7 @@ export default function Experience({ experiences }) {
         <SectionHeader label="Career" title="Professional Experience" number="03" />
         <div className="timeline">
           {experiences.map((exp, i) => (
-            <ScrollReveal key={exp.role} delay={i * 120}>
+            <ScrollReveal key={`${exp.period}-${exp.role}`} delay={i * 120}>
               <article className="timeline-item">
                 <span className="timeline-index" aria-hidden="true">
                   {String(i + 1).padStart(2, '0')}

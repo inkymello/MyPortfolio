@@ -1,11 +1,11 @@
 [
   {
-    "category": "BSc Final Year Research - Deep Learning",
+    "category": "BSc Final Year Research — Deep Learning",
     "title": "X-Ray Information System: Deep Neural Network Approach",
-    "description": "Automated bone fracture detection from musculoskeletal X-rays using ResNet50 trained on MURA v1.1 with Flask API and React Native integration for clinical decision support.",
+    "description": "AI-powered clinical decision support system for automated bone fracture detection from musculoskeletal X-ray images. A ResNet50 model was trained on the MURA v1.1 dataset of about 40,000 radiographs, reaching 83% body-part classification accuracy and 81% fracture detection accuracy, then integrated into a Flask REST API and React Native mobile application.",
     "tech": [
       "Python",
-      "TensorFlow / Keras",
+      "TensorFlow/Keras",
       "OpenCV",
       "Flask",
       "React Native",
@@ -15,7 +15,7 @@
     ],
     "links": [
       {
-        "label": "View Demo",
+        "label": "Live Demo",
         "href": "https://drive.google.com/drive/folders/1OACP5DoCA_7rsmQ6dctdU70K_pJURnW6?usp=sharing"
       },
       {
@@ -25,31 +25,54 @@
     ]
   },
   {
-    "category": "HCI Coursework - Computer Vision",
-    "title": "Hand-Gesture-Controlled Tetris Game (Tetra Thrill)",
-    "description": "Gesture-driven Tetris for HCI coursework using Mediapipe hand landmark detection and pygame game logic.",
+    "category": "MSc Coursework — Interactive Visualisation",
+    "title": "Interactive Coffee Shop Data Visualization Dashboard",
+    "description": "Team dashboard analysing coffee shop transactions across three locations. Includes a temporal heat map of transaction patterns by day and hour, a store location map for geographical insight, and a scatter plot of revenue variation to support exploratory analysis.",
     "tech": [
-      "Python",
-      "OpenCV",
-      "Mediapipe",
-      "pygame",
+      "JavaScript",
+      "D3.js",
+      "HTML5",
+      "CSS3",
+      "Data Visualization",
       "Git"
     ],
     "links": [
       {
-        "label": "View Demo",
-        "href": "https://drive.google.com/file/d/1laN17Z4nbRVpbeAMcfnIEMMnJaieMmrS/view?usp=sharing"
+        "label": "Live Demo",
+        "href": "https://inkymello.github.io/The-Roast-Report---The-Morning-Rush/"
       },
       {
         "label": "GitHub",
-        "href": "https://github.com/inkymello/Hand-Gesture-Controlled-Tertis-Game.git"
+        "href": "https://github.com/inkymello/group4-interactive-visualisation"
       }
     ]
   },
   {
-    "category": "Creative Coding - Generative Art",
+    "category": "HCI Coursework — Computer Vision",
+    "title": "Hand-Gesture-Controlled Tetris Game (Tetra Thrill)",
+    "description": "Gesture-controlled Tetris built to demonstrate Human-Computer Interaction through real-time computer vision. Hand landmark detection with MediaPipe is combined with OpenCV and Pygame for a touch-free gaming experience.",
+    "tech": [
+      "Python",
+      "OpenCV",
+      "MediaPipe",
+      "Pygame",
+      "Git"
+    ],
+    "links": [
+      {
+        "label": "Live Demo",
+        "href": "https://drive.google.com/file/d/1laN17Z4nbRVpbeAMcfnIEMMnJaieMmrS/view?usp=sharing"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/inkymello/Hand-Gesture-Controlled-Tertis-Game"
+      }
+    ]
+  },
+  {
+    "category": "Creative Coding — Generative Art",
     "title": "Kaleidoscope Snowflake Generator (Snow KaleidoCraft Studio)",
-    "description": "Interactive browser tool generating unique symmetrical snowflakes in p5.js with real-time parameter control.",
+    "description": "Interactive browser-based creative coding application that generates unique, symmetrical snowflake patterns. Real-time parameter controls and mathematical symmetry are implemented with p5.js.",
     "tech": [
       "JavaScript",
       "p5.js",
@@ -58,58 +81,36 @@
     ],
     "links": [
       {
-        "label": "View Demo",
+        "label": "Live Demo",
         "href": "https://drive.google.com/file/d/1qd-JSRgd-NfB8QvMAgUHongMk3150X0q/view?usp=sharing"
       },
       {
         "label": "GitHub",
-        "href": "https://github.com/inkymello/Kaleidoscope-Snowflake-Generator.git"
+        "href": "https://github.com/inkymello/Kaleidoscope-Snowflake-Generator"
       }
     ]
   },
   {
-    "category": "Full-Stack Web - Database Systems",
+    "category": "Full-Stack Web — Database Systems",
     "title": "Sinhala Literature Book Store Management System",
-    "description": "Full-stack bookstore system with inventory, order processing, and a customer catalog on PHP and MySQL.",
+    "description": "Full-stack bookstore management system for inventory, order processing, and customer browsing. Built with responsive interfaces and a PHP-MySQL backend as part of CSC 364 Seminar II coursework.",
     "tech": [
       "PHP",
       "MySQL",
       "XAMPP",
       "HTML5",
       "CSS3",
-      "JavaScript"
+      "JavaScript",
+      "Git"
     ],
     "links": [
       {
-        "label": "View Demo",
+        "label": "Live Demo",
         "href": "https://drive.google.com/file/d/1Spaf-R3qgRbCK0J1FkfGkhZ58KIxJf-9/view?usp=sharing"
       },
       {
         "label": "GitHub",
-        "href": "https://github.com/inkymello/Sinhala-Literature-Book-Store-Management-System.git"
-      }
-    ]
-  },
-  {
-    "category": "Full-Stack Web - Database Systems",
-    "title": "Sinhala Literature Book Store Management System",
-    "description": "Full-stack bookstore system with inventory, order processing, and a customer catalog on PHP and MySQL.",
-    "tech": [
-      "PHP",
-      "MySQL",
-      "XAMPP",
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "links": [
-      {
-        "label": "View Demo",
-        "href": "https://drive.google.com/file/d/1Spaf-R3qgRbCK0J1FkfGkhZ58KIxJf-9/view?usp=sharing"
-      },
-      {
-        "label": "GitHub",
-        "href": "https://github.com/inkymello/Sinhala-Literature-Book-Store-Management-System.git"
+        "href": "https://github.com/inkymello/Sinhala-Literature-Book-Store-Management-System"
       }
     ]
   }

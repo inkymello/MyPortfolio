@@ -31,7 +31,7 @@ function App() {
         <Projects projects={projects} />
         <Contact contact={profile.contact} />
       </main>
-      <Footer />
+      <Footer contact={profile.contact} />
     </div>
   )
 }

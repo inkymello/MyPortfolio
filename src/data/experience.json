@@ -1,59 +1,89 @@
 [
   {
-    "period": "May 2026 - Present",
-    "role": "Engineer - Systems Support (Service Delivery & Compliance)",
-    "company": "Millennium IT ESP - Managed Infrastructure Services",
-    "summary": "Assigned to the Service Delivery and Compliance team within Managed Infrastructure Services, focused on performance monitoring and reporting for key client engagements.",
+    "period": "October 2026 – Present",
+    "role": "Systems Support Engineer",
+    "company": "Millennium IT ESP — BDO Australia, Managed Infrastructure Services",
+    "summary": "Manage end-to-end IT service desk operations for an enterprise client, covering onboarding, incident handling, access administration, and Microsoft 365 support.",
     "highlights": [
-      "Designing Power BI and Apache Superset dashboards for project performance monitoring",
-      "Providing analyst support for Onsys Pty Ltd, Dole Asia, South Asia Gateway Terminals, Sri Lankan Airlines, Goodhope, BDO Payroll, and Samsonite projects."
-    ],
-    "tags": ["Power BI", "Apache Superset", "Reporting", "Dashboard Design"]
-  },
-  {
-    "period": "May 2025 - April 2026",
-    "role": "Engineer - Systems Support",
-    "company": "Millennium IT ESP - Honeylight Consulting (Australia)",
-    "summary": "Deputed as a Systems Support Engineer for Honeylight Consulting under a managed services engagement, handling day-to-day IT operations.",
-    "highlights": [
-      "System, network, and firewall administration across client infrastructure",
-      "IT service management aligned with ITIL 4 practices",
-      "Incident triage and lifecycle resolution",
-      "HPE Aruba network management and configuration",
-      "NOC support via PRTG alert monitoring and escalation",
-      "Daily systems and platform administration checklist management"
+      "Run new starter onboarding, user provisioning, employee offboarding, and internal staff transfers.",
+      "Triage, classify, troubleshoot, and resolve incidents and service requests in line with ITIL 4 practices.",
+      "Coordinate P1/P2 major incidents, including escalations, stakeholder communication, and documentation.",
+      "Administer account unlocks, password resets, MFA, and permission requests after validating access requirements.",
+      "Support Microsoft 365, Outlook, Teams, shared mailboxes, OneDrive, SharePoint, VPN, Citrix, and remote access.",
+      "Handle laptop provisioning, Windows Autopilot enrolment, device swaps, and endpoint or meeting-room hardware issues."
     ],
     "tags": [
-      "System Administration",
-      "Network Administration",
-      "Firewall Administration",
-      "PRTG Monitoring",
-      "Incident Management",
-      "HPE Aruba"
+      "Microsoft 365",
+      "ServiceNow",
+      "ITIL 4",
+      "Active Directory",
+      "Intune",
+      "Windows Autopilot",
+      "VPN",
+      "Citrix"
     ]
   },
   {
-    "period": "September 2024 - April 2025",
-    "role": "Intern - Managed Services (Associate Systems Support Engineer)",
-    "company": "Millennium IT ESP - AIA Insurance (Sri Lanka)",
-    "summary": "Delivered end-user support across hardware, software, and network domains in a regulated financial services environment.",
+    "period": "May 2026 – October 2026",
+    "role": "Systems Support Engineer — Service Delivery & Compliance",
+    "company": "Millennium IT ESP — Managed Infrastructure Services",
+    "summary": "Supported enterprise client engagements through performance monitoring, reporting, and analytics within the Service Delivery and Compliance team.",
     "highlights": [
-      "Resolved hardware, software, and network issues across L1 and L2 tickets",
-      "Installed and maintained systems, software, and peripherals",
-      "Assisted endpoint deployment for computers and mobile devices",
-      "Managed user access permissions and compliance controls",
-      "Handled ServiceNow support tickets via email and phone",
-      "Maintained IT asset inventory and license tracking"
+      "Designed interactive Power BI and Apache Superset dashboards to monitor project KPIs, service performance, and operational metrics.",
+      "Provided analyst support for enterprise clients including Onsys Pty Ltd, Dole Asia, South Asia Gateway Terminals, SriLankan Airlines, Goodhope, BDO Payroll, and Samsonite.",
+      "Worked with cross-functional teams to improve reporting accuracy and support data-driven operational decisions."
     ],
     "tags": [
-      "SCCM",
-      "Forcepoint",
-      "CrowdStrike",
+      "Power BI",
+      "Apache Superset",
+      "Dashboard Design",
+      "Reporting",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "period": "May 2025 – April 2026",
+    "role": "Systems Support Engineer",
+    "company": "Millennium IT ESP — Honeylight Consulting (Australia)",
+    "summary": "Deputed under a managed services engagement to administer the client's enterprise IT infrastructure and maintain high system availability.",
+    "highlights": [
+      "Administered Windows systems, enterprise networks, and firewall environments.",
+      "Managed IT infrastructure and service delivery activities aligned with ITIL 4 best practices.",
+      "Performed incident identification, troubleshooting, root cause analysis, and end-to-end resolution.",
+      "Configured and maintained HPE Aruba networking infrastructure.",
+      "Provided NOC support through PRTG monitoring, alert management, and escalation.",
+      "Completed daily Systems and Platform Administration checklists for infrastructure health and compliance."
+    ],
+    "tags": [
+      "HPE Aruba",
+      "PRTG",
+      "Windows Server",
+      "Network Administration",
+      "Firewall Administration",
+      "ITIL 4"
+    ]
+  },
+  {
+    "period": "September 2024 – April 2025",
+    "role": "Intern — Managed Infrastructure Services",
+    "company": "Millennium IT ESP — AIA Insurance",
+    "summary": "Provided first-line technical support in a managed services environment, resolving hardware, software, and network incidents against SLA targets.",
+    "highlights": [
+      "Diagnosed and resolved L1/L2 technical issues while maintaining SLA compliance.",
+      "Installed, configured, and maintained desktop systems, operating systems, applications, and peripherals.",
+      "Supported laptop, desktop, and mobile device deployment across the enterprise environment.",
+      "Managed Active Directory user accounts, access permissions, and security compliance.",
+      "Handled IT service requests through ServiceNow across email, phone, and ticketing channels.",
+      "Maintained IT asset inventory, endpoint security, and software licensing records."
+    ],
+    "tags": [
       "ServiceNow",
-      "Bitlocker",
+      "SCCM",
       "Microsoft Intune",
-      "ITSM",
-      "Compliance Management"
+      "CrowdStrike",
+      "Forcepoint",
+      "BitLocker",
+      "Active Directory"
     ]
   }
 ]

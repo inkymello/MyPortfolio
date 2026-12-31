@@ -1,7 +1,7 @@
 # Imasha Ilamperuma - Professional Portfolio
 
 
-A modern, high-performance, responsive portfolio showcasing my background in Systems Engineering and Business Intelligence. Built with React and Vite.
+A modern, responsive portfolio showcasing my background as a Systems Support Engineer and Business Intelligence professional. Built with React and Vite.
 
 ## Live Demo
 [View Live Portfolio](https://inkymello.github.io/MyPortfolio/)

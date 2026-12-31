@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import ThemeToggle from './ThemeToggle'
 
 const navItems = [
   { id: 'about', label: 'About' },
@@ -48,17 +49,6 @@ export default function Navbar({ name }) {
     <header className={`site-nav${scrolled ? ' nav-scrolled' : ''}`} id="home">
       <a href="#home" className="brand-mark">{name}</a>
 
-      <button
-        className={`hamburger${menuOpen ? ' active' : ''}`}
-        onClick={() => setMenuOpen(!menuOpen)}
-        aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-        aria-expanded={menuOpen}
-      >
-        <span className="hamburger-line" />
-        <span className="hamburger-line" />
-        <span className="hamburger-line" />
-      </button>
-
       <nav
         className={`nav-menu${menuOpen ? ' open' : ''}`}
         aria-label="Primary navigation"
@@ -74,6 +64,20 @@ export default function Navbar({ name }) {
           </a>
         ))}
       </nav>
+
+      <div className="nav-actions">
+        <ThemeToggle />
+        <button
+          className={`hamburger${menuOpen ? ' active' : ''}`}
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={menuOpen}
+        >
+          <span className="hamburger-line" />
+          <span className="hamburger-line" />
+          <span className="hamburger-line" />
+        </button>
+      </div>
     </header>
   )
 }

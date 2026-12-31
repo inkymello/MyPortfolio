@@ -1,10 +1,10 @@
 {
-  "siteTitle": "Imasha Ilamperuma - Systems Engineer & Business Intelligence Enthusiast",
+  "siteTitle": "Imasha Ilamperuma — Systems Support Engineer & BI Analyst",
   "hero": {
-    "label": "Systems Support Engineer & Business Intelligence Enthusiast",
+    "label": "Systems Support Engineer | Business Intelligence & Analytics",
     "firstName": "Imasha",
     "lastName": "Ilamperuma",
-    "summary": "Bridging managed IT infrastructure and data-driven intelligence. Currently pursuing MSc Business Intelligence & Analytics at Teesside University, UK.",
+    "summary": "Enterprise IT service delivery and infrastructure support, paired with Power BI, Apache Superset, Snowflake, Python, and SQL. Currently pursuing an MSc in Business Intelligence and Analytics at Teesside University, UK.",
     "primaryAction": {
       "label": "Get In Touch",
       "href": "#contact"
@@ -15,27 +15,32 @@
     },
     "photo": {
       "src": "./Image.PNG",
-      "alt": "Imasha Ilamperuma"
-    }
+      "alt": "Portrait of Imasha Ilamperuma"
+    },
+    "stats": [
+      { "value": "2+", "label": "Years Experience" },
+      { "value": "5", "label": "Featured Projects" },
+      { "value": "5", "label": "Certifications" },
+      { "value": "MSc", "label": "Currently Pursuing" }
+    ]
   },
   "about": [
-    "I am a dedicated and analytical technology professional with a BSc (Hons) in Computer Science from the University of Sri Jayewardenepura, Sri Lanka, and a growing career as a Systems Support Engineer at Millennium IT ESP.",
-    "With hands-on experience managing IT infrastructure, network operations, and enterprise service management, I focus on turning operational complexity into clear, measurable outcomes through data-driven approaches.",
-    "I am currently completing an MSc in Business Intelligence and Analytics at Teesside University, UK, which deepens my expertise in analytics, decision science, and digital transformation. My long-term goal is to close the gap between technology infrastructure and business strategy by converting system telemetry and operational data into actionable intelligence.",
-    "I believe in deliberate, continuous learning and applying analytical rigor to every challenge, technical or strategic."
+    "I am a Systems Support Engineer with experience in enterprise IT service delivery, infrastructure support, and IT service management, backed by a growing specialism in Business Intelligence and Analytics.",
+    "In managed infrastructure environments I handle incident and service request management, user access administration, endpoint support, and Microsoft 365 operations. I also design interactive Power BI and Apache Superset dashboards that turn service performance and operational metrics into clear KPI reporting.",
+    "I hold a BSc (Hons) in Computer Science from the University of Sri Jayewardenepura and I am currently pursuing an MSc in Business Intelligence and Analytics at Teesside University, UK. My aim is to connect reliable IT operations with data-driven decision-making."
   ],
   "facts": [
     {
       "label": "Current Role",
-      "value": "Engineer - Systems Support (Service Delivery and Compliance), Managed Infrastructure Services, Millennium IT ESP"
+      "value": "Systems Support Engineer, Millennium IT ESP — BDO Australia, Managed Infrastructure Services"
     },
     {
       "label": "Postgraduate Study",
-      "value": "MSc Business Intelligence & Analytics, Teesside University, UK (2026 - Present)"
+      "value": "MSc Business Intelligence & Analytics, Teesside University, UK (2026 – Present)"
     },
     {
       "label": "Undergraduate Degree",
-      "value": "BSc (Hons) Computer Science - Second Class Upper, University of Sri Jayewardenepura (2021 - 2025)"
+      "value": "BSc (Special) Computer Science, CGPA 3.30, Second Class Upper, University of Sri Jayewardenepura (2021 – 2025)"
     },
     {
       "label": "Location",
@@ -44,6 +49,7 @@
   ],
   "contact": {
     "email": "ichathurangi2000@gmail.com",
+    "phone": "+94 701118530",
     "linkedin": "https://www.linkedin.com/in/imasha-ilamperuma-0a1792185/",
     "github": "https://github.com/inkymello",
     "resume": "./Imasha_Ilamperuma.pdf"

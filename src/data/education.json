@@ -2,20 +2,19 @@
   {
     "degree": "MSc in Business Intelligence and Analytics",
     "school": "Teesside University, United Kingdom",
-    "period": "February 2026 - Present",
+    "period": "2026 – Present",
     "details": [
-      "Focus areas: advanced data analytics, business decision science, and digital transformation",
-      "Developing expertise in BI tooling, statistical modeling, and enterprise reporting"
+      "Currently pursuing postgraduate study in business intelligence and analytics.",
+      "Focus areas include analytics, decision science, and digital transformation."
     ]
   },
   {
-    "degree": "BSc (Hons) in Computer Science",
+    "degree": "BSc (Special) Computer Science",
     "school": "University of Sri Jayewardenepura, Sri Lanka",
-    "period": "June 2021 - June 2025",
+    "period": "2021 – 2025",
     "details": [
-      "Graduated with Second Class Upper Division",
-      "Relevant coursework: Data Structures and Algorithms, Machine Learning, Artificial Intelligence, Big Data, and Database Management Systems",
-      "Final year research: X-Ray Information System with deep neural network approach on MURA v1.1"
+      "CGPA: 3.30 (Second Class – Upper Division).",
+      "Final year research: X-Ray Information System using a deep neural network approach on the MURA v1.1 dataset."
     ]
   }
 ]

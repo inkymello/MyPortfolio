@@ -1,51 +1,64 @@
 [
   {
-    "category": "Infrastructure & Operations",
+    "category": "Infrastructure & Endpoint Management",
     "items": [
-      "System, Network & Firewall Administration",
-      "IT Infrastructure & Service Management",
-      "Network Operations Centre (NOC) Support - PRTG Monitoring",
-      "HPE Aruba Networking",
-      "Troubleshooting & Incident Management (L1/L2)",
-      "Security & Endpoint Management - SCCM, CrowdStrike, Intune",
-      "ITIL 4 Service Management",
-      "Cloud & Managed Services"
+      "System Administration",
+      "Active Directory",
+      "Windows 10/11",
+      "SCCM",
+      "Intune",
+      "Windows Autopilot",
+      "Networking",
+      "VPN / Citrix",
+      "Firewall Support",
+      "HPE Aruba",
+      "PRTG"
     ]
   },
   {
-    "category": "Data & Analytics",
+    "category": "Business Intelligence",
     "items": [
-      "Business Intelligence & Data Analytics",
-      "Power BI Dashboard Development",
-      "Apache Superset Reporting",
-      "Snowflake Data Engineering",
-      "Data-Driven Problem Solving & Process Optimization",
-      "Python - TensorFlow, OpenCV, Flask",
-      "SQL & Database Management",
-      "Machine Learning & Deep Learning (ResNet50, Keras)"
+      "Power BI",
+      "Snowflake",
+      "Apache Superset",
+      "Data Visualization",
+      "Analytics",
+      "D3.js",
+      "SQL"
     ]
   },
   {
-    "category": "Tools & Platforms",
+    "category": "Programming",
     "items": [
-      "ServiceNow - ITSM Ticketing",
-      "Forcepoint / Bitlocker / Microsoft Intune",
-      "Docker & Google Colab",
-      "React Native & p5.js",
-      "PHP / MySQL / XAMPP",
-      "Git & Version Control",
-      "Project Management Fundamentals (PMI)"
+      "Python",
+      "PHP",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "MySQL",
+      "Flask",
+      "React Native"
     ]
   },
   {
-    "category": "Interpersonal",
+    "category": "AI / ML",
     "items": [
-      "Analytical Thinking & Critical Reasoning",
-      "Attention to Detail",
-      "Cross-Functional Communication",
-      "Time Management under SLA Pressure",
-      "Leadership & Initiative",
-      "Continuous Learning Orientation"
+      "TensorFlow",
+      "OpenCV",
+      "Docker",
+      "Machine Learning",
+      "Deep Learning"
+    ]
+  },
+  {
+    "category": "Professional Skills",
+    "items": [
+      "Leadership",
+      "Communication",
+      "Teamwork",
+      "Critical Thinking",
+      "Problem Solving",
+      "ITIL 4 Service Management"
     ]
   }
 ]

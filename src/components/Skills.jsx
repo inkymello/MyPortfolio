@@ -6,7 +6,7 @@ export default function Skills({ skills }) {
     <section id="skills" className="section">
       <div className="container">
         <SectionHeader label="Competencies" title="Skills & Expertise" number="02" />
-        <div className="grid-two">
+        <div className="grid-two skills-grid">
           {skills.map((group, i) => (
             <ScrollReveal key={group.category} delay={i * 100}>
               <article className="panel skill-panel">

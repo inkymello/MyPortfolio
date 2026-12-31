@@ -3,13 +3,7 @@ import ScrollReveal from './ScrollReveal'
 
 export default function Hero({ hero, resumeUrl }) {
   const [imageReady, setImageReady] = useState(true)
-
-  const stats = [
-    { value: '3+', label: 'Years Experience' },
-    { value: '4', label: 'Projects Built' },
-    { value: '4', label: 'Certifications' },
-    { value: 'MSc', label: 'Currently Pursuing' },
-  ]
+  const stats = hero.stats ?? []
 
   return (
     <section className="hero-block">
@@ -45,7 +39,7 @@ export default function Hero({ hero, resumeUrl }) {
                   target="_blank"
                   rel="noreferrer"
                   className="button-secondary"
-                  download="Imasha_Ilamperuma_CV.pdf"
+                  download="Imasha_Ilamperuma_Professional_CV.pdf"
                 >
                   Download Resume
                 </a>

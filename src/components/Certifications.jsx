@@ -6,7 +6,7 @@ export default function Certifications({ certifications }) {
     <section id="certifications" className="section section-surface">
       <div className="container">
         <SectionHeader label="Professional Development" title="Licenses & Certifications" number="05" />
-        <div className="grid-two">
+        <div className="grid-three">
           {certifications.map((cert, i) => (
             <ScrollReveal key={cert.id} delay={i * 100}>
               <article className="panel cert-panel">
