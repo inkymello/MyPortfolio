@@ -866,6 +866,22 @@ button:focus-visible {
 /* ================================================================
    CERTIFICATIONS
    ================================================================ */
+.cert-group + .cert-group {
+  margin-top: 2.5rem;
+}
+
+.cert-group-title {
+  margin-top: 2.5rem;
+  font-size: 1.05rem;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--foreground);
+}
+
+.cert-group .grid-three {
+  margin-top: 1.25rem;
+}
+
 .cert-panel {
   padding-top: 2rem;
 }

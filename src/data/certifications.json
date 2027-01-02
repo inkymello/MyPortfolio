@@ -1,32 +1,47 @@
 [
   {
-    "name": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals",
-    "issuer": "Microsoft",
-    "date": "Issued December 2026",
-    "id": "A62717FC041245AF"
+    "group": "Professional Certifications",
+    "items": [
+      {
+        "name": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals – AB-900",
+        "issuer": "Microsoft",
+        "date": "Issued December 2026",
+        "id": "A62717FC041245AF",
+        "idLabel": "Credential ID"
+      },
+      {
+        "name": "Google Project Management Professional Certificate",
+        "issuer": "Google Career Certificates",
+        "date": "Issued June 2026",
+        "id": "DYU2GD9B153V",
+        "idLabel": "Credential ID"
+      },
+      {
+        "name": "Snowflake Data Engineering Professional Certificate",
+        "issuer": "Snowflake via Coursera",
+        "date": "Issued May 2026",
+        "id": "I9ZNYP155YT1",
+        "idLabel": "Credential ID"
+      }
+    ]
   },
   {
-    "name": "Google Project Management Professional Certificate",
-    "issuer": "Google Career Certificates",
-    "date": "Issued June 2026",
-    "id": "DYU2GD9B153V"
-  },
-  {
-    "name": "ITIL 4 Foundation",
-    "issuer": "Logical Operations",
-    "date": "Issued May 2026",
-    "id": "B18K9T6BSMF7"
-  },
-  {
-    "name": "Snowflake Data Engineering Professional",
-    "issuer": "Snowflake",
-    "date": "Issued May 2026",
-    "id": "I9ZNYP155YT1"
-  },
-  {
-    "name": "Fundamentals of Predictive Project Management",
-    "issuer": "Project Management Institute (PMI)",
-    "date": "Issued April 2026",
-    "id": "KICKOFF"
+    "group": "Additional Learning",
+    "items": [
+      {
+        "name": "ITIL 4 Foundation Specialization",
+        "issuer": "Logical Operations via Coursera",
+        "date": "Issued May 2026",
+        "id": "B18K9T6BSMF7",
+        "idLabel": "Credential ID"
+      },
+      {
+        "name": "Fundamentals of Predictive Project Management",
+        "issuer": "Project Management Institute (PMI)",
+        "date": "Issued April 2026",
+        "id": "KICKOFF",
+        "idLabel": "Badge"
+      }
+    ]
   }
 ]
